@@ -1,0 +1,15 @@
+[
+  {"id":"bank_kyc","kind":"message","label":"Bank KYC SMS","expected":"High+","text":"Dear Customer, your SBI account will be blocked within 24 hours. Complete KYC update immediately: http://sbi-kyc-update.top/login and share OTP to verify."},
+  {"id":"courier","kind":"message","label":"Courier fee","expected":"High+","text":"India Post: your parcel is on hold due to incomplete address. Pay Rs 49 redelivery fee within 12 hours: bit.ly/3xYzAbc"},
+  {"id":"upi_refund","kind":"message","label":"UPI refund","expected":"High+","text":"Hello, your electricity refund of Rs 2,300 is pending. Approve the UPI collect request and enter your UPI PIN to receive the money."},
+  {"id":"digital_arrest","kind":"message","label":"Digital arrest call","expected":"High+","text":"This is a CBI officer. A parcel in your name contains illegal items and an arrest warrant is issued. Do not tell anyone and stay on video call. Pay the verification amount of Rs 50,000 now."},
+  {"id":"tech_support","kind":"message","label":"Tech support","expected":"High+","text":"Microsoft Security Alert: your computer is infected with a virus. Call support now and install AnyDesk so our technician can remove it."},
+  {"id":"legit_otp","kind":"message","label":"Genuine OTP (safe)","expected":"Low","text":"123456 is your OTP for login to Amazon. Valid for 10 minutes. Do not share this OTP with anyone."},
+  {"id":"legit_friend","kind":"message","label":"Friend message (safe)","expected":"Low","text":"Hey, are we still on for dinner at 8 tonight? I will book the table."},
+  {"id":"fake_job","kind":"offer","label":"Fake job","expected":"High+","text":"Congratulations! You are selected for a work from home part-time job. Earn Rs 5000/day, no experience required. Pay Rs 999 registration fee to confirm your offer letter. Contact HR on WhatsApp now."},
+  {"id":"crypto","kind":"offer","label":"Crypto doubling","expected":"High+","text":"Invest Rs 10,000 in our USDT trading plan and get guaranteed returns, double your money in 7 days. 100% risk-free. Join our Telegram group now."},
+  {"id":"lottery","kind":"offer","label":"Lottery prize","expected":"High+","text":"Congratulations! You have won a lucky draw prize of Rs 25,00,000. Claim your reward now by paying the processing fee."},
+  {"id":"url_lookalike","kind":"url","label":"Lookalike login","expected":"High+","text":"http://paypa1-secure-login.xyz/verify/account"},
+  {"id":"url_ip","kind":"url","label":"IP address bank page","expected":"High+","text":"http://192.168.10.5/bank/login.php"},
+  {"id":"url_github","kind":"url","label":"github.com (low)","expected":"Low","text":"https://github.com"}
+]
