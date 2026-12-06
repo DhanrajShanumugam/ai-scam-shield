@@ -35,11 +35,6 @@ Push to a public GitHub repo, create the app with `app.py` as entry point, and p
 ## Limitations
 Heuristic detection can miss new scams or flag unusual genuine messages. The tool never declares a link safe.
 
-
-## Screenshots
-![Risk report](screenshots/report.png)
-![URL checker](screenshots/url.png)
-![Dashboard](screenshots/dashboard.png)
 ##### 📸 Project Screenshots
 
 ### 1. Application Homepage
