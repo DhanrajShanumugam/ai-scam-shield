@@ -39,13 +39,13 @@ Heuristic detection can miss new scams or flag unusual genuine messages. The too
 ## 📸 Project Screenshots
 
 ### 1. Application Homepage
-![AI Scam Shield Homepage](screenshots/homepage.png)
+[View Homepage Screenshot](screenshots/homepage.png)
 
 ### 2. Scam Detection
-![Scam Detection Result](screenshots/scam-detection.png)
+[View Scam Detection Screenshot](screenshots/scam-detection.png)
 
 ### 3. URL Analysis
-![URL Analysis](screenshots/url-analysis.png)
+[View URL Analysis Screenshot](screenshots/url-analysis.png)
 
 ### 4. Risk Assessment Report
-![Risk Assessment](screenshots/risk-report.png)
+[View Risk Assessment Screenshot](screenshots/risk-report.png)
